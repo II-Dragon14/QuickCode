@@ -101,7 +101,7 @@ Mistyped choices just show a message and ask again, so you never have to relaunc
         [3] Uninstall an application
     [3] apt                (Linux, if installed)
     [4] pacman             (Linux, if installed)
-[4] Find a QuickCode       (look up the code for any action)
+[4] Make a QuickCode       (practice run of the menus, gives you a code)
 [0] Exit
 ```
 
@@ -120,7 +120,7 @@ QuickCode links related steps so you don't have to go back to the menu:
 
 Every menu choice is a number, so the code for any action is just the numbers you'd press to reach it, joined together. For example, Version control (`1`) then Stage files (`1`) is `11`.
 
-**Finding a code:** pick **[4] Find a QuickCode** on the main menu. It lists every action with its code, and you can type a word like `branch` to filter the list.
+**Making a code:** pick **[4] Make a QuickCode** on the main menu. It's a mini version of the menus: click through to the action you want and QuickCode shows the code instead of doing it. Nothing is run, so it's safe to explore, and you can keep going to make more codes. Typing a code inside it isn't accepted, since it's only for making them.
 
 **Using a code:**
 
@@ -143,7 +143,7 @@ Good to know:
 
 - Nothing is saved. A code is just the menu numbers, so it works forever without any setup.
 - A code is the menus you pick, not how far a flow goes, so stage → commit → push is `11`.
-- The finder only lists codes that exist on your system. On Windows, winget is `2` under Install Programs. On Linux, apt is `3` and pacman is `4`, so codes aren't portable between systems.
+- The practice menu only offers options that exist on your system. On Windows, winget is `2` under Install Programs. On Linux, apt is `3` and pacman is `4`, so codes aren't portable between systems.
 - A wrong digit stops the replay and shows "That's not a valid option, try again." at that menu.
 - `qc hello` (anything that isn't a number) prints a short usage message.
 
